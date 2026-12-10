@@ -3,10 +3,26 @@ import path from 'node:path';
 import _ from 'lodash';
 import parse from './parsers.js';
 
+const formats = {
+  '.json': 'json',
+  '.yml': 'yaml',
+  '.yaml': 'yaml',
+};
+
+const getFormat = (filepath) => {
+  const extension = path.extname(filepath).toLowerCase();
+  const format = formats[extension];
+  if (!format) {
+    throw new Error(`Unsupported file extension: '${extension}'`);
+  }
+  return format;
+};
+
 const readFile = (filepath) => {
+  const format = getFormat(filepath);
   const fullPath = path.resolve(process.cwd(), filepath);
   const content = fs.readFileSync(fullPath, 'utf-8');
-  return parse(content, path.extname(fullPath));
+  return parse(content, format);
 };
 
 const buildDiff = (data1, data2) => {

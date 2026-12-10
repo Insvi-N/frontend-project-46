@@ -26,6 +26,8 @@ cd frontend-project-46
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
 [![asciicast](https://asciinema.org/a/jybh2SUQ7wECKws7.svg)](https://asciinema.org/a/jybh2SUQ7wECKws7)
+
+[![asciicast](https://asciinema.org/a/BToJAIGf53vow63Q.svg)](https://asciinema.org/a/BToJAIGf53vow63Q)
 ---
 
 <details>

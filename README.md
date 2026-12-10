@@ -84,7 +84,7 @@ console.log(genDiff('file1.json', 'file2.json', 'plain'));
 
 ### Формат json
 
-[![asciicast](https://asciinema.org/a/LPHlmkBqS7eG2gyL.svg)](https://asciinema.org/a/LPHlmkBqS7eG
+[![asciicast](https://asciinema.org/a/LPHlmkBqS7eG2gyL.svg)](https://asciinema.org/a/LPHlmkBqS7eG)
 
 
 <details>

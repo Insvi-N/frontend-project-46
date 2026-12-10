@@ -33,7 +33,7 @@ cd frontend-project-46
 
 [![asciicast](https://asciinema.org/a/erItQmTTLZCje1K6.svg)](https://asciinema.org/a/erItQmTTLZCje1K6)
 
-
+[![asciicast](https://asciinema.org/a/LPHlmkBqS7eG2gyL.svg)](https://asciinema.org/a/LPHlmkBqS7eG2gyL)
 ---
 
 <details>

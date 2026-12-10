@@ -22,6 +22,12 @@ test.each(pairs)('plain diff for %s', (_ext, file1, file2) => {
   expect(genDiff(getFixturePath(file1), getFixturePath(file2), 'plain')).toEqual(expected);
 });
 
+test.each(pairs)('json diff for %s', (_ext, file1, file2) => {
+  const actual = genDiff(getFixturePath(file1), getFixturePath(file2), 'json');
+  const expected = JSON.parse(readFixture('expected_json.json'));
+  expect(JSON.parse(actual)).toEqual(expected);
+});
+
 test('json and yaml can be compared with each other', () => {
   const expected = readFixture('expected_stylish.txt');
   expect(genDiff(getFixturePath('file1.json'), getFixturePath('file2.yml'))).toEqual(expected);

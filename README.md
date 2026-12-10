@@ -17,24 +17,38 @@
 
 <!-- Опишите установку: клонирование, зависимости, переменные окружения -->
 
+Требуется [Node.js](https://nodejs.org/) версии 22 (LTS) или новее, а также `git` и `make`.
+
 ```bash
 git clone https://github.com/Insvi-N/frontend-project-46.git
 cd frontend-project-46
+make install
+npm link
+```
+
+- `make install` устанавливает зависимости проекта.
+- `npm link` подключает утилиту локально, после этого команда `gendiff` доступна из любой папки. Публикации пакета в npm не происходит.
+
+Проверить, что всё работает:
+
+```bash
+gendiff -h
 ```
 
 ## Использование
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Плоские JSON
 [![asciicast](https://asciinema.org/a/jybh2SUQ7wECKws7.svg)](https://asciinema.org/a/jybh2SUQ7wECKws7)
-
+YAML
 [![asciicast](https://asciinema.org/a/BToJAIGf53vow63Q.svg)](https://asciinema.org/a/BToJAIGf53vow63Q)
-
+Вложенные структуры (stylish)
 [![asciicast](https://asciinema.org/a/PDep5PbTMRW0BbOP.svg)](https://asciinema.org/a/PDep5PbTMRW0BbOP)
-
+Формат plain
 [![asciicast](https://asciinema.org/a/erItQmTTLZCje1K6.svg)](https://asciinema.org/a/erItQmTTLZCje1K6)
-
+Формат json
 [![asciicast](https://asciinema.org/a/LPHlmkBqS7eG2gyL.svg)](https://asciinema.org/a/LPHlmkBqS7eG2gyL)
----
+
 
 <details>
 <summary>Автоматические тесты Хекслета</summary>

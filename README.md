@@ -4,18 +4,19 @@
 
 [![CI](https://github.com/Insvi-N/frontend-project-46/actions/workflows/ci.yml/badge.svg)](https://github.com/Insvi-N/frontend-project-46/actions/workflows/ci.yml)
 
-Узнаете, как создавать cli приложения, парсить и форматировать данные в json, yaml. Научитесь проектировать архитектуру приложений. А также писать unit-тесты.
+Консольная утилита, которая сравнивает два конфигурационных файла (JSON или YAML) и показывает различия в одном из трёх форматов: `stylish`, `plain` или `json`.
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/frontend
+
 Как это должно работать: https://asciinema.org/a/Pe6QypnLEmFWssNAjCOJN1iii
 
 ## Стек
 
-- JavaScript
+- JavaScript (Node.js, ES-модули)
+- Vitest, ESLint
+- GitHub Actions
 
 ## Установка
-
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
 
 Требуется [Node.js](https://nodejs.org/) версии 22 (LTS) или новее, а также `git` и `make`.
 
@@ -37,17 +38,53 @@ gendiff -h
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
-Плоские JSON
+```bash
+gendiff [options] <filepath1> <filepath2>
+```
+
+| Опция | Описание |
+| --- | --- |
+| `-f, --format <type>` | формат вывода: `stylish` (по умолчанию), `plain`, `json` |
+| `-V, --version` | вывести номер версии |
+| `-h, --help` | вывести справку |
+
+Примеры:
+
+```bash
+gendiff file1.json file2.json
+gendiff --format plain file1.yml file2.yml
+gendiff -f json file1.json file2.yml
+```
+
+Использование как библиотеки:
+
+```js
+import genDiff from '@hexlet/code';
+
+console.log(genDiff('file1.json', 'file2.json', 'plain'));
+```
+
+## Демонстрация
+
+### Плоские JSON
+
 [![asciicast](https://asciinema.org/a/jybh2SUQ7wECKws7.svg)](https://asciinema.org/a/jybh2SUQ7wECKws7)
-YAML
+
+### YAML
+
 [![asciicast](https://asciinema.org/a/BToJAIGf53vow63Q.svg)](https://asciinema.org/a/BToJAIGf53vow63Q)
-Вложенные структуры (stylish)
+
+### Вложенные структуры (stylish)
+
 [![asciicast](https://asciinema.org/a/PDep5PbTMRW0BbOP.svg)](https://asciinema.org/a/PDep5PbTMRW0BbOP)
-Формат plain
+
+### Формат plain
+
 [![asciicast](https://asciinema.org/a/erItQmTTLZCje1K6.svg)](https://asciinema.org/a/erItQmTTLZCje1K6)
-Формат json
-[![asciicast](https://asciinema.org/a/LPHlmkBqS7eG2gyL.svg)](https://asciinema.org/a/LPHlmkBqS7eG2gyL)
+
+### Формат json
+
+[![asciicast](https://asciinema.org/a/LPHlmkBqS7eG2gyL.svg)](https://asciinema.org/a/LPHlmkBqS7eG
 
 
 <details>
